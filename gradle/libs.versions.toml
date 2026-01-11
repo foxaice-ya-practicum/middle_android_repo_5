@@ -1,4 +1,8 @@
 [versions]
+compile-sdk = "34"
+min-sdk = "24"
+target-sdk = "34"
+
 agp = "8.7.2"
 kotlin = "2.0.0"
 coreKtx = "1.15.0"
@@ -20,6 +24,9 @@ appcompat = "1.7.0"
 material = "1.12.0"
 
 [libraries]
+android-gradlePlugin = { module = "com.android.tools.build:gradle", version.ref = "agp" }
+kotlin-gradlePlugin = { module = "org.jetbrains.kotlin:kotlin-gradle-plugin", version.ref = "kotlin" }
+
 androidx-core-ktx = { group = "androidx.core", name = "core-ktx", version.ref = "coreKtx" }
 junit = { group = "junit", name = "junit", version.ref = "junit" }
 androidx-junit = { group = "androidx.test.ext", name = "junit", version.ref = "junitVersion" }
@@ -53,4 +60,5 @@ kotlin-android = { id = "org.jetbrains.kotlin.android", version.ref = "kotlin" }
 kotlin-compose = { id = "org.jetbrains.kotlin.plugin.compose", version.ref = "kotlin" }
 kotlin-kapt = { id = "kotlin-kapt" }
 android-library = { id = "com.android.library", version.ref = "agp" }
+convention-android-feature = { id = "com.yandex.practicum.middle_homework_5.android.feature", version = "unspecified" }
 
